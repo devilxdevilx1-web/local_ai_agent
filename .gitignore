@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+venv/
+.env/
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+
+# Streamlit
+.streamlit/
+
+# Memory / sessions (VERY IMPORTANT)
+memory/sessions/
+
+# Plots
+*.png
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+venv/
+.env/
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+
+# Streamlit
+.streamlit/
+
+# Memory / sessions (VERY IMPORTANT)
+memory/sessions/
+
+# Plots
+*.png
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
